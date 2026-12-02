@@ -1,4 +1,4 @@
-﻿#!/bin/bash
+#!/bin/bash
 # ==============================================================================
 # Script: 01_separacao_dados.sh
 # Trabalho Prático 1 - Sistemas Operativos (Sistema Eugénio)

@@ -1,4 +1,4 @@
-﻿#!/bin/bash
+#!/bin/bash
 # ==============================================================================
 # Script: 05_simula_escrita.sh
 # Trabalho Prático 1 - Sistemas Operativos (Sistema Eugénio)

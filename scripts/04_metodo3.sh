@@ -1,4 +1,4 @@
-﻿#!/bin/bash
+#!/bin/bash
 # ==============================================================================
 # Script: 04_metodo3.sh
 # Trabalho Prático 1 - Sistemas Operativos (Sistema Eugénio)

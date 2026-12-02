@@ -1,4 +1,4 @@
-﻿#!/bin/bash
+#!/bin/bash
 # ==============================================================================
 # Script: 03_truncagem.sh
 # Trabalho Prático 1 - Sistemas Operativos (Sistema Eugénio)

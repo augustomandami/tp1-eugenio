@@ -1,4 +1,4 @@
-﻿#!/bin/bash
+#!/bin/bash
 # ==============================================================================
 # Script: run_all.sh
 # Trabalho Prático 1 - Sistemas Operativos (Sistema Eugénio)

@@ -1,4 +1,4 @@
-﻿#!/bin/bash
+#!/bin/bash
 # ==============================================================================
 # Script: 02_contracao.sh
 # Trabalho Prático 1 - Sistemas Operativos (Sistema Eugénio)
